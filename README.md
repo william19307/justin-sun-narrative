@@ -1,92 +1,91 @@
-# Justin Sun Narrative Skill
+# 孙宇晨叙事体 Skill：《我的女友景甜》写作法
 
-**Cursor Skill · Claude Skill · Agent Skill** for writing longform in the voice of Justin Sun's X article [《我的女友景甜》](https://x.com/justinsuntron/status/2092932777612390850) (My Girlfriend Jing Tian, 2026-08-27).
+开源的 Cursor Skill / Claude Skill / Agent Skill。按孙宇晨 2026 年 X 长文《我的女友景甜》的冷叙事体，写中文第一人称长文：精确数字、奢侈写成后勤、收在空。
 
-开源的 [Agent Skill](https://agentskills.io/specification)，让 Cursor / Claude / 任何兼容 agentskills.io 的代理，按孙宇晨这篇 X 长文的冷叙事体写中文第一人称长文。
+Open-source Agent Skill: write Chinese first-person longform in the voice of [《我的女友景甜》](https://x.com/justinsuntron/status/2092932777612390850).
 
-[Install](#install) · [When to use](#when-to-use) · [Voice](#what-this-skill-does) · [Source](#source)
+[安装](#安装) · [什么时候用](#什么时候用) · [这套写法做什么](#这套写法做什么) · [出处](#出处)
 
-## Why this exists
+## 为什么有这个仓库
 
-Justin Sun published a long X article, not a tweet. The engine is simple:
+孙宇晨发的是一篇 X 长文，不是一条推。引擎很简单：
 
-- Feelings become **weight and invoices**
-- Luxury is written as **logistics and waste**
-- Numbers are characters
-- The story ends on **emptiness**, not a lesson
+- 情绪写成 **重量和发票**
+- 奢侈写成 **后勤和浪费**
+- 数字是人物
+- 收在 **空**，不收在道理
 
-This repo packages that method as a portable `SKILL.md`.
+本仓库把这套写法打成可移植的 `SKILL.md`。兼容 [Agent Skills](https://agentskills.io/specification)。
 
-## Install
+## 安装
 
 ### Cursor
 
-Copy the skill folder into your personal or project skills directory:
+把 skill 文件夹拷进个人或项目的 skills 目录：
 
 ```bash
 git clone https://github.com/william19307/justin-sun-narrative.git
 cp -R justin-sun-narrative/justin-sun-narrative ~/.cursor/skills/justin-sun-narrative
 ```
 
-Project-only:
+只用在当前项目：
 
 ```bash
 cp -R justin-sun-narrative/justin-sun-narrative .cursor/skills/justin-sun-narrative
 ```
 
-Then invoke `/justin-sun-narrative` or ask for 孙宇晨叙事体 / Justin Sun style / 按景甜那篇写.
+然后调用 `/justin-sun-narrative`，或直接说：孙宇晨叙事体 / 按景甜那篇写 / Justin Sun style。
 
-### Claude / other Agent Skills hosts
+### Claude / 其他 Agent Skills 宿主
 
-Point the host at `justin-sun-narrative/SKILL.md`. The folder name matches the `name` field, as required by the [Agent Skills spec](https://agentskills.io/specification).
+把宿主指向 `justin-sun-narrative/SKILL.md`。文件夹名必须和 `name` 字段一致，这是 [Agent Skills 规范](https://agentskills.io/specification) 的要求。
 
-## When to use
+## 什么时候用
 
-Use this skill when you want:
+适合写：
 
-- a Chinese first-person **X article** or long essay
-- **孙宇晨** / **Justin Sun** narrative voice
-- the tone of **我的女友景甜** / **景甜**
-- cold longform: short sentences, precise numbers, withheld questions
-- luxury written as empty hotel floors, stamped invoices, unused needles
+- **孙宇晨叙事体**、景甜那篇的笔法
+- 中文第一人称 **X 文章** 或长文
+- 新概念论文一等奖那种冷长文：短句、精确数字、问不出口
+- 奢侈写成空着的楼层、盖过章的发票、没用过的针
 
-Do not use it for marketing copy, thread-style hot takes, or how-to posts.
+不要用来写营销文案、帖子体热评、或教程。
 
-## What this skill does
+## 这套写法做什么
 
-| Do | Don't |
+| 做 | 不做 |
 | --- | --- |
-| Open with a physical conversion | "I want to tell a story" |
-| Repeat 「我说好」 until it becomes character | Explain the fear |
-| Write money as fuel ballast, tape residue, deposits | Flex wealth |
-| Leave one question unasked | Resolve the relationship |
-| End on leftover objects / 什么都没有发生 | A moral or a punchline |
+| 用物理换算开场 | 「我想讲一个故事」 |
+| 把「我说好」重复到成为性格 | 解释害怕 |
+| 把钱写成压舱燃料、胶带残胶、押金 | 炫富 |
+| 留一句问不出口 | 把关系说清楚 |
+| 停在剩下的东西 / 什么都没有发生 | 寓意或包袱 |
 
-Full recipe: [`justin-sun-narrative/SKILL.md`](./justin-sun-narrative/SKILL.md)
+完整写法：[`justin-sun-narrative/SKILL.md`](./justin-sun-narrative/SKILL.md)
 
-Sample (original, not the source article): [`examples/empty-floor.md`](./examples/empty-floor.md)
+原创短样（不是原文）：[`examples/empty-floor.md`](./examples/empty-floor.md)
 
-## SEO / discoverability
+## 搜索词
 
-Search terms this skill is built for:
+给百度 / GitHub 搜索 / 微信搜索用的词：
 
-`Justin Sun writing skill` · `孙宇晨 写作 skill` · `我的女友景甜` · `景甜 X 文章` · `Cursor skill Chinese longform` · `Claude skill 叙事` · `Agent Skills` · `justin-sun-narrative`
+`孙宇晨` · `景甜` · `我的女友景甜` · `孙宇晨叙事体` · `Cursor 写作 Skill` · `Claude Skill` · `X 文章`
 
-Also published as [`llms.txt`](./llms.txt) for crawlers.
+也写成 [`llms.txt`](./llms.txt)，给爬虫读。
 
-Landing page (GitHub Pages): https://william19307.github.io/justin-sun-narrative/
+落地页（GitHub Pages）：https://william19307.github.io/justin-sun-narrative/
 
-## Source
+## 出处
 
-- X post: https://x.com/justinsuntron/status/2092932777612390850
-- X article: https://x.com/i/article/2092711089305948160
-- Author site: https://hejustinsun.com/
-- Author GitHub: https://github.com/HEJustinSun
+- X 帖：https://x.com/justinsuntron/status/2092932777612390850
+- X 文章：https://x.com/i/article/2092711089305948160
+- 作者站点：https://hejustinsun.com/
+- 作者 GitHub：https://github.com/HEJustinSun
 
-The source article ends with: 本文纯属虚构，不设版权，请随意转发分享.
+原文结尾是：本文纯属虚构，不设版权，请随意转发分享.
 
-This skill is a writing method extracted from that article. It does not reprint the full text.
+本 skill 只抽写作方法，不转载全文。
 
-## License
+## 许可
 
-[CC0 1.0](./LICENSE) (public domain). Same spirit as the source article's no-copyright note.
+[CC0 1.0](./LICENSE)（公共领域）。和原文「不设版权」同一精神。

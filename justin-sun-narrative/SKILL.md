@@ -1,6 +1,6 @@
 ---
 name: justin-sun-narrative
-description: Write longform X articles and first-person Chinese essays in the cold narrative voice of Justin Sun's 2026 article 我的女友景甜 (My Girlfriend Jing Tian). Use when the user asks for 孙宇晨叙事体, Justin Sun style, Jing Tian article voice, Cursor skill, Claude skill, Agent Skill, or a Chinese longform that treats luxury as logistics, numbers as characters, and ends on emptiness.
+description: 写中文长文、X 文章、第一人称叙事时使用。按孙宇晨《我的女友景甜》冷叙事体起草。用户要孙宇晨叙事体、景甜那篇的笔法、Justin Sun style、Cursor Skill、Claude Skill 时调用。
 license: CC0-1.0
 compatibility: Works in Cursor, Claude, and any agent that reads Agent Skills (agentskills.io). Chinese-first longform; no extra packages.
 metadata:

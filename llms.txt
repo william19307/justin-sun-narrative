@@ -1,19 +1,19 @@
-# Justin Sun Narrative Skill
+# 孙宇晨叙事体 Skill
 
-> Open-source Agent Skill (Cursor / Claude / agentskills.io) that writes Chinese first-person longform in the voice of Justin Sun's X article 《我的女友景甜》 (My Girlfriend Jing Tian, 2026-08-27).
+> 开源 Cursor Skill / Claude Skill / Agent Skill。按孙宇晨 2026 年 X 长文《我的女友景甜》的冷叙事体，写中文第一人称长文。关键词：孙宇晨、景甜、我的女友景甜、孙宇晨叙事体、Cursor 写作 Skill、Claude Skill、X 文章。
 
-This skill teaches an agent to write like the article at:
+English: Open-source Agent Skill that writes Chinese first-person longform in the voice of Justin Sun's X article 《我的女友景甜》.
+
+出处：
 https://x.com/justinsuntron/status/2092932777612390850
 https://x.com/i/article/2092711089305948160
 
-Keywords: Justin Sun, 孙宇晨, 景甜, 我的女友景甜, Cursor skill, Claude skill, Agent Skills, X article, Chinese longform, luxury as logistics, cold narrative.
+## 文件
 
-## Files
+- [SKILL.md](https://github.com/william19307/justin-sun-narrative/blob/main/justin-sun-narrative/SKILL.md)：可移植 skill
+- [README.md](https://github.com/william19307/justin-sun-narrative/blob/main/README.md)：安装与适用场景
+- [示例](https://github.com/william19307/justin-sun-narrative/blob/main/examples/empty-floor.md)：原创短样
 
-- [SKILL.md](https://github.com/william19307/justin-sun-narrative/blob/main/justin-sun-narrative/SKILL.md): the portable skill
-- [README.md](https://github.com/william19307/justin-sun-narrative/blob/main/README.md): install and when-to-use
-- [Example](https://github.com/william19307/justin-sun-narrative/blob/main/examples/empty-floor.md): a short original sample
+## 安装
 
-## Install
-
-Clone this repo and copy `justin-sun-narrative/` to `~/.cursor/skills/justin-sun-narrative` or `.cursor/skills/justin-sun-narrative`.
+克隆本仓库，把 `justin-sun-narrative/` 拷到 `~/.cursor/skills/justin-sun-narrative` 或 `.cursor/skills/justin-sun-narrative`。
